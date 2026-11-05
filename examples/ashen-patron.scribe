@@ -1,0 +1,87 @@
+{
+  "author": "Scribe Format Examples",
+  "description": "A small bundle: an item, a spell and a feat.",
+  "entries": [
+    {
+      "definition": {
+        "data": {
+          "costCopper": null,
+          "magic": {
+            "attunement": true,
+            "rarity": "rare"
+          },
+          "weight": "2 lb."
+        },
+        "description": "A dented brass censer. Its smoke never quite settles, and it smells of a house you once lived in.",
+        "effects": [
+          {
+            "change": "resistance",
+            "damageType": "fire"
+          }
+        ],
+        "id": "homebrew.censer-of-ash-7f3a2c",
+        "kind": "item",
+        "name": "Censer of Ash",
+        "provenance": "homebrew",
+        "revision": "r1762128000000",
+        "schemaVersion": 2
+      }
+    },
+    {
+      "definition": {
+        "data": {
+          "attack": false,
+          "classes": [
+            "sorcerer",
+            "wizard"
+          ],
+          "concentration": true,
+          "damage": true,
+          "level": 2
+        },
+        "description": "You draw a thread of embers between two points you can see within 60 feet. A creature that crosses it takes fire damage.",
+        "effects": [],
+        "id": "homebrew.emberline-4d10ae",
+        "kind": "spell",
+        "name": "Emberline",
+        "provenance": "homebrew",
+        "revision": "r1762128000000",
+        "schemaVersion": 2
+      }
+    },
+    {
+      "definition": {
+        "data": {
+          "category": "general",
+          "minimumLevel": 4,
+          "repeatable": false
+        },
+        "description": "You read land the way others read a page. You always know which way is north, and you can sketch a usable map of anywhere you have walked.",
+        "effects": [
+          {
+            "amount": 5,
+            "change": "speed",
+            "movement": "walk"
+          },
+          {
+            "change": "trait",
+            "name": "Never Lost",
+            "text": "You always know which way is north."
+          }
+        ],
+        "id": "homebrew.keen-cartographer-91b2f0",
+        "kind": "feat",
+        "name": "Keen Cartographer",
+        "provenance": "homebrew",
+        "revision": "r1762128000000",
+        "schemaVersion": 2
+      }
+    }
+  ],
+  "format": "dungeon-scriber.homebrew",
+  "formatVersion": 1,
+  "license": "CC-BY-4.0",
+  "name": "The Ashen Patron",
+  "source": "https://github.com/EdgarSaldivar/scribe-format",
+  "version": "2"
+}

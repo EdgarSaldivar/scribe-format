@@ -1,0 +1,39 @@
+{
+  "author": "Scribe Format Examples",
+  "description": "A species.",
+  "entries": [
+    {
+      "definition": {
+        "data": {
+          "darkvision": 60,
+          "sizes": "Small or Medium",
+          "speed": 30
+        },
+        "description": "Small-town folk with ash-grey skin and warm hands, who say their grandparents walked out of a volcano.",
+        "effects": [
+          {
+            "change": "resistance",
+            "damageType": "fire"
+          },
+          {
+            "change": "trait",
+            "name": "Warm Hands",
+            "text": "You can light a candle or a pipe with a touch."
+          }
+        ],
+        "id": "homebrew.emberkin-c37a11",
+        "kind": "species",
+        "name": "Emberkin",
+        "provenance": "homebrew",
+        "revision": "r1762128000000",
+        "schemaVersion": 2
+      }
+    }
+  ],
+  "format": "dungeon-scriber.homebrew",
+  "formatVersion": 1,
+  "license": "CC-BY-4.0",
+  "name": "Emberkin",
+  "source": "https://github.com/EdgarSaldivar/scribe-format",
+  "version": "1"
+}

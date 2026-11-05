@@ -1,0 +1,41 @@
+{
+  "author": "Scribe Format Examples",
+  "description": "A fighter subclass.",
+  "entries": [
+    {
+      "definition": {
+        "data": {
+          "classId": "fighter",
+          "features": [
+            {
+              "description": "As a bonus action, ring your bell. One creature you can see within 30 feet has disadvantage on its next attack roll.",
+              "id": "homebrew.order-of-the-hollow-bell-2b91c4.toll",
+              "level": 3,
+              "name": "Toll the Bell"
+            },
+            {
+              "description": "When you use Toll the Bell, a second creature within 10 feet of the first is affected too.",
+              "id": "homebrew.order-of-the-hollow-bell-2b91c4.echo",
+              "level": 7,
+              "name": "Echoing Toll"
+            }
+          ]
+        },
+        "description": "Fighters who carry a cracked bell into battle and swear it rings for their enemies.",
+        "effects": [],
+        "id": "homebrew.order-of-the-hollow-bell-2b91c4",
+        "kind": "subclass",
+        "name": "Order of the Hollow Bell",
+        "provenance": "homebrew",
+        "revision": "r1762128000000",
+        "schemaVersion": 2
+      }
+    }
+  ],
+  "format": "dungeon-scriber.homebrew",
+  "formatVersion": 1,
+  "license": "CC-BY-4.0",
+  "name": "Order of the Hollow Bell",
+  "source": "https://github.com/EdgarSaldivar/scribe-format",
+  "version": "1"
+}

@@ -1,0 +1,52 @@
+{
+  "author": "Scribe Format Examples",
+  "description": "A background.",
+  "entries": [
+    {
+      "definition": {
+        "data": {
+          "abilityOptions": [
+            "dexterity",
+            "wisdom",
+            "charisma"
+          ],
+          "equipment": {
+            "a": {
+              "copper": 1000,
+              "items": [
+                {
+                  "itemId": "rope",
+                  "quantity": 1
+                }
+              ]
+            },
+            "b": {
+              "copper": 5000
+            }
+          },
+          "featId": "alert",
+          "featSpellList": null,
+          "skills": [
+            "perception",
+            "stealth"
+          ],
+          "toolId": "navigators-tools"
+        },
+        "description": "You walked the same streets every dusk with a pole and a flame, and you know who is awake at what hour.",
+        "effects": [],
+        "id": "homebrew.lamplighter-08ef52",
+        "kind": "background",
+        "name": "Lamplighter",
+        "provenance": "homebrew",
+        "revision": "r1762128000000",
+        "schemaVersion": 2
+      }
+    }
+  ],
+  "format": "dungeon-scriber.homebrew",
+  "formatVersion": 1,
+  "license": "CC-BY-4.0",
+  "name": "Lamplighter",
+  "source": "https://github.com/EdgarSaldivar/scribe-format",
+  "version": "1"
+}

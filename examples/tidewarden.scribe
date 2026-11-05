@@ -1,0 +1,417 @@
+{
+  "author": "Scribe Format Examples",
+  "description": "A full class, with its level 1 to 20 table.",
+  "entries": [
+    {
+      "definition": {
+        "data": {
+          "armorTraining": [
+            "light",
+            "medium",
+            "shield"
+          ],
+          "casting": null,
+          "hitDie": 10,
+          "levels": [
+            {
+              "features": [
+                "Tidal Step",
+                "Salt Sense"
+              ],
+              "level": 1,
+              "proficiency": 2,
+              "slots": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "values": {}
+            },
+            {
+              "features": [
+                "Undertow"
+              ],
+              "level": 2,
+              "proficiency": 2,
+              "slots": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "values": {}
+            },
+            {
+              "features": [
+                "Tidewarden Oath"
+              ],
+              "level": 3,
+              "proficiency": 2,
+              "slots": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "values": {}
+            },
+            {
+              "features": [
+                "Ability Score Improvement"
+              ],
+              "level": 4,
+              "proficiency": 2,
+              "slots": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "values": {}
+            },
+            {
+              "features": [
+                "Extra Attack"
+              ],
+              "level": 5,
+              "proficiency": 3,
+              "slots": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "values": {}
+            },
+            {
+              "features": [],
+              "level": 6,
+              "proficiency": 3,
+              "slots": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "values": {}
+            },
+            {
+              "features": [],
+              "level": 7,
+              "proficiency": 3,
+              "slots": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "values": {}
+            },
+            {
+              "features": [
+                "Ability Score Improvement"
+              ],
+              "level": 8,
+              "proficiency": 3,
+              "slots": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "values": {}
+            },
+            {
+              "features": [],
+              "level": 9,
+              "proficiency": 4,
+              "slots": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "values": {}
+            },
+            {
+              "features": [],
+              "level": 10,
+              "proficiency": 4,
+              "slots": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "values": {}
+            },
+            {
+              "features": [
+                "Riptide"
+              ],
+              "level": 11,
+              "proficiency": 4,
+              "slots": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "values": {}
+            },
+            {
+              "features": [
+                "Ability Score Improvement"
+              ],
+              "level": 12,
+              "proficiency": 4,
+              "slots": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "values": {}
+            },
+            {
+              "features": [],
+              "level": 13,
+              "proficiency": 5,
+              "slots": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "values": {}
+            },
+            {
+              "features": [],
+              "level": 14,
+              "proficiency": 5,
+              "slots": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "values": {}
+            },
+            {
+              "features": [],
+              "level": 15,
+              "proficiency": 5,
+              "slots": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "values": {}
+            },
+            {
+              "features": [
+                "Ability Score Improvement"
+              ],
+              "level": 16,
+              "proficiency": 5,
+              "slots": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "values": {}
+            },
+            {
+              "features": [],
+              "level": 17,
+              "proficiency": 6,
+              "slots": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "values": {}
+            },
+            {
+              "features": [],
+              "level": 18,
+              "proficiency": 6,
+              "slots": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "values": {}
+            },
+            {
+              "features": [
+                "Ability Score Improvement"
+              ],
+              "level": 19,
+              "proficiency": 6,
+              "slots": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "values": {}
+            },
+            {
+              "features": [
+                "Master of the Shallows"
+              ],
+              "level": 20,
+              "proficiency": 6,
+              "slots": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "values": {}
+            }
+          ],
+          "primaryAbilities": [
+            "strength",
+            "wisdom"
+          ],
+          "primaryMode": "any",
+          "savingThrows": [
+            "strength",
+            "wisdom"
+          ],
+          "skillChoices": {
+            "count": 2,
+            "options": [
+              "athletics",
+              "nature",
+              "perception",
+              "survival"
+            ]
+          },
+          "weaponProficiencies": "Simple and martial weapons"
+        },
+        "description": "Coast guards of an old order, who fight in the surf and know when the water will turn.",
+        "effects": [],
+        "id": "homebrew.tidewarden-6ac4d7",
+        "kind": "class",
+        "name": "Tidewarden",
+        "provenance": "homebrew",
+        "revision": "r1762128000000",
+        "schemaVersion": 2
+      }
+    }
+  ],
+  "format": "dungeon-scriber.homebrew",
+  "formatVersion": 1,
+  "license": "CC-BY-4.0",
+  "name": "Tidewarden",
+  "source": "https://github.com/EdgarSaldivar/scribe-format",
+  "version": "1"
+}

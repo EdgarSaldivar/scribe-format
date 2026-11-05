@@ -1,0 +1,68 @@
+{
+  "$id": "https://raw.githubusercontent.com/EdgarSaldivar/scribe-format/main/schema/scribe-file.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "properties": {
+    "author": {
+      "maxLength": 200,
+      "type": "string"
+    },
+    "description": {
+      "maxLength": 2000,
+      "type": "string"
+    },
+    "entries": {
+      "items": {
+        "properties": {
+          "author": {
+            "type": "string"
+          },
+          "definition": {
+            "$ref": "definition.schema.json"
+          },
+          "license": {
+            "type": "string"
+          },
+          "version": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "definition"
+        ],
+        "type": "object"
+      },
+      "maxItems": 250,
+      "minItems": 1,
+      "type": "array"
+    },
+    "format": {
+      "const": "dungeon-scriber.homebrew"
+    },
+    "formatVersion": {
+      "const": 1
+    },
+    "license": {
+      "maxLength": 100,
+      "type": "string"
+    },
+    "name": {
+      "maxLength": 200,
+      "type": "string"
+    },
+    "source": {
+      "format": "uri",
+      "type": "string"
+    },
+    "version": {
+      "maxLength": 40,
+      "type": "string"
+    }
+  },
+  "required": [
+    "format",
+    "formatVersion",
+    "entries"
+  ],
+  "title": "A .scribe file, format 1",
+  "type": "object"
+}

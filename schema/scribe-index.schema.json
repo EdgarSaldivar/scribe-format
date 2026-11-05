@@ -1,0 +1,76 @@
+{
+  "$id": "https://raw.githubusercontent.com/EdgarSaldivar/scribe-format/main/schema/scribe-index.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "properties": {
+    "author": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "entries": {
+      "items": {
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "kind": {
+            "enum": [
+              "species",
+              "background",
+              "feat",
+              "item",
+              "spell",
+              "subclass",
+              "class"
+            ]
+          },
+          "name": {
+            "type": "string"
+          },
+          "path": {
+            "pattern": "^(?!/)(?!.*\\.\\.)(?!.*://).+$",
+            "type": "string"
+          },
+          "sha256": {
+            "pattern": "^[0-9a-f]{64}$",
+            "type": "string"
+          },
+          "summary": {
+            "type": "string"
+          },
+          "version": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "name",
+          "path"
+        ],
+        "type": "object"
+      },
+      "maxItems": 2000,
+      "type": "array"
+    },
+    "format": {
+      "const": "dungeon-scriber.homebrew-index"
+    },
+    "formatVersion": {
+      "const": 1
+    },
+    "license": {
+      "type": "string"
+    },
+    "name": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "format",
+    "formatVersion",
+    "entries"
+  ],
+  "title": "A repo's scribe-index.json, format 1",
+  "type": "object"
+}

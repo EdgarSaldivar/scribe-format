@@ -1,0 +1,73 @@
+{
+  "author": "Scribe Format Examples",
+  "description": "Made-up entries that show the .scribe format.",
+  "entries": [
+    {
+      "id": "homebrew.censer-of-ash-7f3a2c",
+      "kind": "item",
+      "name": "Censer of Ash",
+      "path": "examples/ashen-patron.scribe",
+      "sha256": "1f53c8b12abddb63163f6fc13c4aa49c37c3d03f5a48e3ad85a0e7d30233100b",
+      "summary": "Wondrous item · rare · attunement",
+      "version": "2"
+    },
+    {
+      "id": "homebrew.emberline-4d10ae",
+      "kind": "spell",
+      "name": "Emberline",
+      "path": "examples/ashen-patron.scribe",
+      "sha256": "1f53c8b12abddb63163f6fc13c4aa49c37c3d03f5a48e3ad85a0e7d30233100b",
+      "summary": "2nd-level spell",
+      "version": "2"
+    },
+    {
+      "id": "homebrew.keen-cartographer-91b2f0",
+      "kind": "feat",
+      "name": "Keen Cartographer",
+      "path": "examples/ashen-patron.scribe",
+      "sha256": "1f53c8b12abddb63163f6fc13c4aa49c37c3d03f5a48e3ad85a0e7d30233100b",
+      "summary": "General feat",
+      "version": "2"
+    },
+    {
+      "id": "homebrew.emberkin-c37a11",
+      "kind": "species",
+      "name": "Emberkin",
+      "path": "examples/emberkin.scribe",
+      "sha256": "513eb8aaea6f643e89ce64d0744a499937580c7bda91fd691c288b575bed3f3b",
+      "summary": "Species",
+      "version": "1"
+    },
+    {
+      "id": "homebrew.lamplighter-08ef52",
+      "kind": "background",
+      "name": "Lamplighter",
+      "path": "examples/lamplighter.scribe",
+      "sha256": "bd27c3da6d15c3a4cbeb282d279191214cdfef4375355f5a3b51d35593f52456",
+      "summary": "Background",
+      "version": "1"
+    },
+    {
+      "id": "homebrew.order-of-the-hollow-bell-2b91c4",
+      "kind": "subclass",
+      "name": "Order of the Hollow Bell",
+      "path": "examples/order-of-the-hollow-bell.scribe",
+      "sha256": "f1d85840e48d85edf55ac15118f71f04881e94106bedd9e15b05c517b1fee218",
+      "summary": "Fighter subclass",
+      "version": "1"
+    },
+    {
+      "id": "homebrew.tidewarden-6ac4d7",
+      "kind": "class",
+      "name": "Tidewarden",
+      "path": "examples/tidewarden.scribe",
+      "sha256": "33424ed8f3da4550add72a68605505b822ef5b20dcc80eaf16cf02fa078f4fbe",
+      "summary": "Class",
+      "version": "1"
+    }
+  ],
+  "format": "dungeon-scriber.homebrew-index",
+  "formatVersion": 1,
+  "license": "CC-BY-4.0",
+  "name": "Scribe format examples"
+}
