@@ -31,7 +31,6 @@
         ],
         "type": "object"
       },
-      "maxItems": 250,
       "minItems": 1,
       "type": "array"
     },

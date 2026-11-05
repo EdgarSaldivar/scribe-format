@@ -22,7 +22,8 @@
               "item",
               "spell",
               "subclass",
-              "class"
+              "class",
+              "creature"
             ]
           },
           "name": {

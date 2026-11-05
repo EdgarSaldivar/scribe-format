@@ -1,7 +1,7 @@
 # The `.scribe` format
 
-An open file format for 5E-compatible homebrew: spells, items, feats, species, backgrounds, subclasses
-and classes. It is JSON underneath, so a text editor can write one and a repo can diff it.
+An open file format for 5E-compatible homebrew: spells, items, feats, species, backgrounds, subclasses,
+classes and creatures. It is JSON underneath, so a text editor can write one and a repo can diff it.
 
 Dungeon Scriber, an app for tabletop groups, reads and writes these files. Anyone may write, read or convert them, and you don't need to ask.
 

@@ -1,0 +1,39 @@
+{
+  "author": "Scribe Format Examples",
+  "description": "A creature.",
+  "entries": [
+    {
+      "definition": {
+        "data": {
+          "abilities": {
+            "cha": 6,
+            "con": 13,
+            "dex": 15,
+            "int": 4,
+            "str": 14,
+            "wis": 12
+          },
+          "ac": 13,
+          "cr": "1",
+          "hp": 27,
+          "size": "Medium",
+          "speed": "40 ft.",
+          "type": "beast"
+        },
+        "description": "Ember Bite. The hound's bite leaves a burn that smoulders for an hour.\n\nCinder Trail. Where it runs, the ground stays warm until dawn.",
+        "id": "homebrew.ash-hound-1f2e3d",
+        "kind": "creature",
+        "name": "Ash Hound",
+        "provenance": "homebrew",
+        "revision": "r1762128000000",
+        "schemaVersion": 2
+      },
+      "version": "1"
+    }
+  ],
+  "format": "dungeon-scriber.homebrew",
+  "formatVersion": 1,
+  "license": "CC-BY-4.0",
+  "name": "Ash Hound",
+  "version": "1"
+}

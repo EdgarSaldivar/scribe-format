@@ -6,7 +6,7 @@ A `.scribe` file carries homebrew for Dungeon Scriber: one entry or a bundle of 
 them, under what licence, where they live and which version they are. It is JSON underneath, so a
 text editor can write one and a repo can diff it. Each entry is an authored definition in the rules
 engine's own shape ([Entry shapes](#entry-shapes)), carried unchanged: what the file says is what the
-engine checks.
+engine checks. A [creature](#creatures) has its own shape, which the engine never reads.
 
 The phone reads these files itself: opened from Files, AirDrop, Mail or another app, shared from
 Safari's share menu, fetched once from a link the player pastes, read from a repo the player adds
@@ -64,7 +64,7 @@ until they add it to a campaign.
 | `source` | no | Where the bundle lives, as a URL. Shown as text; never fetched on its own. |
 | `version` | no | The bundle's version (at most 40 characters). |
 | `description` | no | A few words about the bundle (at most 2,000 characters). |
-| `entries` | yes | 1 to 250 entries. |
+| `entries` | yes | At least one entry. The 2 MB file limit is the only limit on how many. |
 
 Each entry:
 
@@ -179,6 +179,51 @@ A file can pass the schemas and still have an entry refused:
 Some changes apply only in play, so they need a `trigger` or `duration` too. The preview names the
 field it refuses, so the quickest check of a new file is to open it in the app.
 
+## Creatures
+
+A creature is an entry whose definition has `kind: "creature"`: a stat block, with its traits and
+actions as text. The rules engine never reads it, so it has no effects and can't go on a character
+sheet. In a campaign it becomes a page in the Codex, and only the table's DM, or its owner when it has
+no DM, can add one there.
+
+```json
+{
+  "schemaVersion": 2,
+  "provenance": "homebrew",
+  "kind": "creature",
+  "id": "homebrew.ash-hound-1f2e3d",
+  "revision": "r1762128000000",
+  "name": "Ash Hound",
+  "description": "Ember Bite. The hound's bite leaves a burn that smoulders for an hour.",
+  "data": {
+    "size": "Medium",
+    "type": "beast",
+    "ac": 13,
+    "hp": 27,
+    "speed": "40 ft.",
+    "cr": "1",
+    "abilities": { "str": 14, "dex": 15, "con": 13, "int": 4, "wis": 12, "cha": 6 }
+  }
+}
+```
+
+| Field | Required | Limits |
+| --- | --- | --- |
+| `id`, `revision`, `provenance` | yes | As for other definitions. |
+| `name` | yes | 1 to 200 characters, not blank. |
+| `description` | no | Traits and actions as text, at most 20,000 characters. A blank line starts a paragraph. |
+| `data.size`, `data.type`, `data.speed`, `data.cr` | no | Text, at most 100 characters each. `cr` is text so it can say `1/4`. |
+| `data.ac` | no | A whole number from 0 to 50. |
+| `data.hp` | no | A whole number from 0 to 9,999. |
+| `data.abilities` | no | `str`, `dex`, `con`, `int`, `wis` and `cha`, all six, each a whole number from 1 to 30. |
+
+Characters are counted as Unicode code points. Any field in `data` may be null or left out. A phone
+checks these limits when it reads the file: an entry over one is shown with the field it refuses, such
+as `data.ac 99 isn't between 0 and 50`, and can't be ticked; the others still come in.
+
+Creatures need no new `formatVersion`. Apps from before them show the entry as one they can't import
+and take the file's other entries.
+
 ## Versions and updates
 
 A version is text. When both versions are numbers separated by dots (`3`, `1.2`, `1.10.0`, with an
@@ -224,7 +269,7 @@ GitHub limits for phones without an account.
 | `entries` | yes | Up to 2,000 entries. |
 | `entries[].id` | yes | The definition's `id`. |
 | `entries[].name` | yes | Its name. |
-| `entries[].kind` | no | `species`, `background`, `feat`, `item`, `spell`, `subclass` or `class`. |
+| `entries[].kind` | no | `species`, `background`, `feat`, `item`, `spell`, `subclass`, `class` or `creature`. |
 | `entries[].summary` | no | A short line for the list ("2nd-level evocation"). |
 | `entries[].version` | no | The entry's version in that file. |
 | `entries[].path` | yes | The file holding it, relative to the index: no leading `/`, no `..`, no scheme. |
@@ -245,10 +290,11 @@ offline too). A reader inflates at most 512 KB.
 The app also reads a player's own Fight Club 5e compendium files (`.xml`), import only. Spells,
 items, feats and species become version 2 definitions; simple modifiers (`ac +1`, `strength +2`,
 `saving throws +1`, `stealth +2`, `speed +10`) become effects; healing potions heal when used.
-Anything else stays in the entry's description, and the preview lists it as not automated.
-Backgrounds, classes and creatures have no shape a Fight Club file can fill, so they are listed and
-left out. An imported entry's `id` comes from its kind and name, so a newer copy of the same file
-replaces it.
+Anything else stays in the entry's description, and the preview lists it as not automated. Monsters
+become creatures: size, type, armor class, hit points, speed, challenge rating and ability scores go
+in the stat block, and the rest stays in the text. Backgrounds and classes have no shape a Fight Club
+file can fill, so they are listed and left out. An imported entry's `id` comes from its kind and name,
+so a newer copy of the same file replaces it.
 
 ## What Dungeon Scriber doesn't do
 

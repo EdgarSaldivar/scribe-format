@@ -7547,6 +7547,9 @@
      "additionalProperties": false
     }
    ]
+  },
+  {
+   "$ref": "#/$defs/creature"
   }
  ],
  "$defs": {
@@ -12429,6 +12432,180 @@
    "minItems": 0,
    "maxItems": 40,
    "uniqueItems": false
+  },
+  "creature": {
+   "type": "object",
+   "description": "A creature: a stat block and its traits and actions as text. The rules engine never reads it. Lengths count Unicode code points.",
+   "required": [
+    "provenance",
+    "kind",
+    "id",
+    "revision",
+    "name"
+   ],
+   "properties": {
+    "schemaVersion": {
+     "enum": [
+      1,
+      2
+     ]
+    },
+    "provenance": {
+     "enum": [
+      "homebrew"
+     ]
+    },
+    "kind": {
+     "enum": [
+      "creature"
+     ]
+    },
+    "id": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 160,
+     "pattern": "^homebrew[.:][a-zA-Z0-9][a-zA-Z0-9.:-]*$"
+    },
+    "revision": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 160,
+     "pattern": "^[a-zA-Z0-9][a-zA-Z0-9.:-]*$"
+    },
+    "name": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 200,
+     "pattern": "\\S"
+    },
+    "description": {
+     "type": "string",
+     "maxLength": 20000
+    },
+    "data": {
+     "type": "object",
+     "properties": {
+      "size": {
+       "oneOf": [
+        {
+         "type": "string",
+         "maxLength": 100
+        },
+        {
+         "type": "null"
+        }
+       ]
+      },
+      "type": {
+       "oneOf": [
+        {
+         "type": "string",
+         "maxLength": 100
+        },
+        {
+         "type": "null"
+        }
+       ]
+      },
+      "speed": {
+       "oneOf": [
+        {
+         "type": "string",
+         "maxLength": 100
+        },
+        {
+         "type": "null"
+        }
+       ]
+      },
+      "cr": {
+       "oneOf": [
+        {
+         "type": "string",
+         "maxLength": 100
+        },
+        {
+         "type": "null"
+        }
+       ]
+      },
+      "ac": {
+       "oneOf": [
+        {
+         "type": "integer",
+         "minimum": 0,
+         "maximum": 50
+        },
+        {
+         "type": "null"
+        }
+       ]
+      },
+      "hp": {
+       "oneOf": [
+        {
+         "type": "integer",
+         "minimum": 0,
+         "maximum": 9999
+        },
+        {
+         "type": "null"
+        }
+       ]
+      },
+      "abilities": {
+       "oneOf": [
+        {
+         "type": "object",
+         "required": [
+          "str",
+          "dex",
+          "con",
+          "int",
+          "wis",
+          "cha"
+         ],
+         "properties": {
+          "str": {
+           "type": "integer",
+           "minimum": 1,
+           "maximum": 30
+          },
+          "dex": {
+           "type": "integer",
+           "minimum": 1,
+           "maximum": 30
+          },
+          "con": {
+           "type": "integer",
+           "minimum": 1,
+           "maximum": 30
+          },
+          "int": {
+           "type": "integer",
+           "minimum": 1,
+           "maximum": 30
+          },
+          "wis": {
+           "type": "integer",
+           "minimum": 1,
+           "maximum": 30
+          },
+          "cha": {
+           "type": "integer",
+           "minimum": 1,
+           "maximum": 30
+          }
+         }
+        },
+        {
+         "type": "null"
+        }
+       ]
+      }
+     }
+    }
+   }
   }
  }
 }

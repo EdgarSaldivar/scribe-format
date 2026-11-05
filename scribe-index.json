@@ -3,6 +3,15 @@
   "description": "Made-up entries that show the .scribe format.",
   "entries": [
     {
+      "id": "homebrew.ash-hound-1f2e3d",
+      "kind": "creature",
+      "name": "Ash Hound",
+      "path": "examples/ash-hound.scribe",
+      "sha256": "d72c1fe0a2c40655a069a6b5755a2f4c95b5e9eab59c3220f433bacdaff3ca2d",
+      "summary": "Medium beast · CR 1",
+      "version": "1"
+    },
+    {
       "id": "homebrew.censer-of-ash-7f3a2c",
       "kind": "item",
       "name": "Censer of Ash",
