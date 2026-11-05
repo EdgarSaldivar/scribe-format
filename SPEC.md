@@ -236,9 +236,11 @@ player applies each update into My homebrew, and adding it to a campaign is a se
 ## A repo's index: `scribe-index.json`
 
 A repo may put a `scribe-index.json` at its root (or at the root of the folder a source link names)
-so a phone can list it and check it for updates in one request. Without one, the phone lists the
-repo's `.scribe` and `.xml` files through the GitHub contents API and reads them one by one, which
-GitHub limits for phones without an account.
+so a phone can list it and check it for updates in one request. Without one, the phone asks GitHub
+for the repo's whole file list in one request, reads its `.scribe`, `.xml` and
+[Foundry](#foundry-files) files one by one, and on later checks reads again only what changed. If
+GitHub won't give that list, the phone walks the folders through the contents API instead, up to 40
+files and 8 folders. GitHub limits both for phones without an account.
 
 ```json
 {
@@ -295,6 +297,21 @@ become creatures: size, type, armor class, hit points, speed, challenge rating a
 in the stat block, and the rest stays in the text. Backgrounds and classes have no shape a Fight Club
 file can fill, so they are listed and left out. An imported entry's `id` comes from its kind and name,
 so a newer copy of the same file replaces it.
+
+## Foundry files
+
+The app also reads what a player gives it from Foundry VTT's 5E-compatible game system, import only: a
+single exported entry (`fvtt-Item-*.json`, `fvtt-Actor-*.json`), an older pack (`.db`, one JSON document
+per line), or a repo the player adds as a source when it keeps JSON source files or older packs. Spells,
+items, feats and species become version 2 definitions, and whole-number active effects the rules track
+become effects. Anything else stays in the entry's description, and the preview lists it as not
+automated. Descriptions come out as plain text, with labels and dice kept and images and links dropped,
+and nothing a file names is ever fetched. A spell that doesn't name its classes goes on every caster's
+list, and the preview says so. Monsters become creatures, as Fight Club monsters do. Classes, subclasses
+and backgrounds are listed and left out for now. A compiled pack (LevelDB) isn't read yet, and says so. A
+bare `module.json` or `system.json` holds no entries, and its links are never followed. An imported
+entry's `id` comes from its kind and name, so a newer copy of the same file replaces it. Its licence is
+one the entry itself states, or none. A Foundry file holds up to 64 MB.
 
 ## What Dungeon Scriber doesn't do
 
