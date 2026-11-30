@@ -17,7 +17,7 @@ until they add it to a campaign.
 ## The file
 
 - Extension `.scribe`; media type `application/vnd.dungeonscriber.homebrew+json`; uniform type
-  `io.saldivar.dungeonscriber.homebrew`, which conforms to `public.json`.
+  `app.dungeonscriber.homebrew`, which conforms to `public.json`.
 - UTF-8 JSON, at most 2 MB.
 - Writers sort keys and indent for people; readers accept any JSON layout.
 
